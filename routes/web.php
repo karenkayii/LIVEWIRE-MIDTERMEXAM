@@ -1,12 +1,16 @@
 <?php
 
+use App\Livewire\Posts\Table as PostsTable;
 use App\Livewire\Users\Table;
 use App\Livewire\Settings\Appearance;
 use App\Livewire\Settings\Password;
 use App\Livewire\Settings\Profile;
 use Illuminate\Support\Facades\Route;
+// Removed incorrect import
 
-Route::get('users', Table::class)->name('users.table');
+Route::get('posts', PostsTable::class);
+
+Route::get('users', Table::class);
 
 Route::get('/', function () {
     return view('welcome');
